@@ -1,0 +1,7 @@
+{
+  "customerId": "CUST-001",
+  "items": [
+    { "productId": "PROD-1", "name": "Teclado", "price": 150, "quantity": 1 },
+    { "productId": "PROD-2", "name": "Mouse", "price": 80, "quantity": 2 }
+  ]
+}
